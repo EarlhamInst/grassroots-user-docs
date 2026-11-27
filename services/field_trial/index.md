@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 
 The Grassroots system running at the Earlham Institute (EI) is being used to gather and catalogue the Field Trial information generated within the Designing Future Wheat (DFW) programme. 
 Typically this information is collected within spreadsheets and Work Package 4 (WP4) has been working with field managers and biologists to standardise these spreadsheets and collection mechanisms.
@@ -35,7 +35,7 @@ To submit data into the DFW Field Trial system, you need to have an ORCID - a un
  * science outputs to be attributable to an individual even if they move employment and 
  * the use of ORCIDs as an authentication mechanism to identify people who are able to use specific services. 
 
-In this case, we can attribute your field trials to you as collectors of this information within DFW, but also control who is able to submit data thus preventing people from gaining access to the system. 
+In this case, we can attribute your field trials to you as collectors of this information within DFW, but also control who is able to submit data thus preventing unauthorised people from gaining access to the system. 
 
 Registering for an ORCID takes a couple of minutes and will not expose any personal information about you. You can follow the [instructions for getting an ORCID](https://grassroots.tools/docs/user/services/field_trial/orcid.md).
 
@@ -53,7 +53,7 @@ Registering for an ORCID takes a couple of minutes and will not expose any perso
 * [Plot Data](https://grassroots.tools/docs/user/services/field_trial/fieldtrials_study_table.md)
 * [Heatmaps](https://grassroots.tools/docs/user/services/field_trial/heatmaps.md)
 * [Field Trial Search Portal](https://grassroots.tools/docs/user/services/field_trial/search_portal.md)
-* [Search Measureld Phenotype Variables](https://grassroots.tools/docs/user/services/field_trial/search_measured_variables.md)
+* [Search Measured Phenotype Variables](https://grassroots.tools/docs/user/services/field_trial/search_measured_variables.md)
 * [Search Treatments](https://grassroots.tools/docs/user/services/field_trial/search_treatments.md)
 
 ### Getting the data:

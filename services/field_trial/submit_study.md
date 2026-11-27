@@ -10,10 +10,10 @@ main forms that you will need to complete and has a number of fields:
  * **Field Trial** *: This is the Field Trial that this Study belongs to. If the Field Trial
       that you require is not in this list, then you’ll need to create it by following the instructions for
       [creating a Field Trial](submit_trial.md).
- * **Location** *: This is the Location where the Study is taking place. If the Locations that
+ * **Location** *: This is the Location where the Study is taking place. If the Location that
       you require is not in this list, then you’ll need to create it by following the instructions for
        [creating a Location](submit_location.md) 
- * **Sowing date**: This is the date when the seeds are shown in the field.
+ * **Sowing date**: This is the date when the seeds are sown in the field.
  * **Harvest date:** This is the date when the crops are harvested. The plots data can be
       entered at the drilling stage in which case this field can be left blank.
  * **Description**: This is a free-text field where a general description of this Study can be
@@ -39,7 +39,7 @@ main forms that you will need to complete and has a number of fields:
       Study
  * **Link**: If there is a web page relating to this Study with more information that will be
       of interest to users, it can be specified here.
-  * **Plots GPS**: If you have a GeoJSON file with the layout of the plots within the field, you can submit it here.
+ * **Plots GPS**: If you have a GeoJSON file with the layout of the plots within the field, you can submit it here.
     To map the plots defined in this Study to the shapes in this file, we have a value called *plot_id* which is set
     to the id of the relevant plot. For instance the following snippet has the shape details for *plot_id* of 60 which 
     refers to the plot with *Plot ID* of 60 in the table uploaded when 
@@ -114,11 +114,11 @@ service and put the unique name of the Treatment, it will likely begin with PECO
 Next you can define the Treatment Factor values that you wish to use in the *Treatment Factors to upload* field.
 This is a table with two columns:
 
-* **Label**: This is value that will be put into each row of the spreadsheet in the column that has the unique name of the Treatment
+* **Label**: This is the value that will be put into each row of the spreadsheet in the column that has the unique name of the Treatment
 as its heading.
 * **Value**: This is the actual value or range of values that the label refers to. 
 
-For example, we could choose [PECO:0007102](http://draco.cyverse.org/amigo/term/PECO:0007102), which is the ontology term defining *nitrogen fertilizer exposure*, as the Treatment that we are 
+For example, we could choose [PECO:0007102](https://browser.planteome.org/amigo/term/PECO:0007102), which is the ontology term defining *nitrogen fertilizer exposure*, as the Treatment that we are 
 interested in. Then, in its table of values, we could have 
 
 | Label | Value |
@@ -137,7 +137,7 @@ Press the + button to add a new set of treatment factors, and under each of them
 
 ### Contributors
 
-If more people are involved in a particular study, it is possible to acknowledge them by adding them as contributors. It is possible to add as many contributors as needed. To add extra contributors, press the + button and then enter their name and email address. optionally, you can also add role, affiliation and ORCID.
+If more people are involved in a particular study, it is possible to acknowledge them by adding them as contributors. It is possible to add as many contributors as needed. To add extra contributors, press the + button and then enter their name and email address. Optionally, you can also add role, affiliation and ORCID.
 
  
-![Add Contrubutors](images/9_contributors_study.png)
+![Add Contributors](images/9_contributors_study.png)

@@ -2,7 +2,7 @@
 
 
 
-All plot tables are acompanied by an interactive heatmap. The heatmap shows the plots layout. To load and display the observations of particulpar phenotype in the study, select the phenotype from the dropdown menu. The heatmap will be updated with the selected phenotype.
+All plot tables are accompanied by an interactive heatmap. The heatmap shows the plots layout. To load and display the observations of a particular phenotype in the study, select the phenotype from the dropdown menu. The heatmap will be updated with the selected phenotype.
 
 ![Plot details](images/5_interactive_heatmap.png)
 

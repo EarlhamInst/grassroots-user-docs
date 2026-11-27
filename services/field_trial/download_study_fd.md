@@ -15,15 +15,15 @@ Once you have downloaded a Study of interest, you can unpack it using the [Grass
 
 
 As an example, we can download the Frictionless Data Package for a Study from the Grassroots Field Trial service and unpack its data. If we use the [DFW TKNIL Set 2 JIC, Harvest 2018 - Seedproduction](https://grassroots.tools/fieldtrial/study/5bcdc979618dc26d682e4a52) Study, we can download its Frictionless data Package from [https://grassroots.tools/frictionless_data_packages/DFW%20TKNIL%20Set%202%20JIC,%20Harvest%202018%20-%20Seedproduction.json](https://grassroots.tools/frictionless_data_packages/DFW%20TKNIL%20Set%202%20JIC,%20Harvest%202018%20-%20Seedproduction.json).
-Once we have this file saved, we can run `grassroots_fd_tool` to extract the data from it. 
+Once we have this file saved, we can run `grassroots_frictionless_data_tool` to extract the data from it. 
 
-To run it, getting the data in Markdown format and writing the output files to directory called `studies`, the command would be
+To run it, getting the data in Markdown format and writing the output files to a directory called `studies`, the command would be
 
 ```
 grassroots_frictionless_data_tool --in "DFW TKNIL Set 2 JIC, Harvest 2018 - Seedproduction.json" --data-fmt markdown --out-dir studies
 ```
 
-We can check the contents of the directory called `studies`. On Windows you can run `dir` or `ls -l` on Linux to see something similar to the following output:
+We can check the contents of the directory called `studies`. You can run `dir` on Windows or `ls -l` on Linux to see something similar to the following output:
 
 ```
 billy@billy-desktop:~/Downloads/studies$ ls -l studies

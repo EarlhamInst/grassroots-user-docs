@@ -1,6 +1,6 @@
+# Scanning QR Codes
 
-
-The unique ID for each plot in a study is encoded as a QR code. The app scans the QR code and retrieves the details of a given plot. To start using the app simply open the camera button and point the camera to a QR code. The app will automatically scan the QR code and retrieve the observations, if any, for the plot.
+The unique ID for each plot in a study is encoded as a QR code. The app scans the QR code and retrieves the details of a given plot. To start using the app simply press the camera button and point the camera to a QR code. The app will automatically scan the QR code and retrieve the observations, if any, for the plot.
 
 
 <div align="center">
@@ -8,7 +8,7 @@ The unique ID for each plot in a study is encoded as a QR code. The app scans th
 </div>
 
 
-To display the observation of a specific phenotype, the user can select the available phenotypes from the dropdown menu. The app will display a table of observations for the selected phenotype.
+To display the observations of a specific phenotype, the user can select the available phenotypes from the dropdown menu. The app will display a table of observations for the selected phenotype.
  
  <div align="center">
     <img src="images/dropdown.jpeg" width="250px"/>
@@ -23,7 +23,7 @@ If the plot has no observations, the app will display a message saying that ther
 
 It is possible to submit as many observations as needed for a given plot. Every time an observation is processed the form is reset and the user can enter a new observation. The return button goes back to the previous screen, and if at least one observation was submitted successfully, it will also refresh the tables of observations. 
 
-This a sample QR code for the plot 1 in the test study:
+This is a sample QR code for the plot 1 in the test study:
 
 ![QR code for plot 1](images/QR_codes/1.png)
 

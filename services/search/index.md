@@ -1,9 +1,9 @@
-##Introduction
+## Introduction
 
 Given that a Grassroots system contains disparate services and a wide variety of data and metadata, it can sometimes be difficult to find the content that you are interested in. 
 To address this, we have created a search service. This has a text box where you simply type in the keywords and this service will search across all of the services, data and metadata within the system and return the relevant results. The service is available at [https://grassroots.tools/service/search](https://grassroots.tools/service/search).
 
-The basic options present you with a text box where you can type in your query and an option to restrict the results to a particular type. Currently the list of types are 
+The basic options present you with a text box where you can type in your query and an option to restrict the results to a particular type. Currently the list of types is:
 
  * **Any**: Return all hits
  * **Dataset**: Only return matching datasets on the [Designing Future Wheat (DFW) Data Portal](https://opendata.earlham.ac.uk/wheat).

@@ -13,6 +13,6 @@ A Trial consists of the following pieces of information
 
 <img src="images/8_submit_trial.png" alt="Submit Field Trial" style="width: 100%;">
 
-Addionally, it is possible to add extra information in this level, such a co-Principal Investigator or another relevant leader or contributor.
+Additionally, it is possible to add extra information at this level, such as a co-Principal Investigator or another relevant leader or contributor.
 
 <img src="images/8_submit_trial_people.png" alt="Submit Field Trial" style="width: 100%;">

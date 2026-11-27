@@ -1,4 +1,4 @@
-##Submit Measured Variables
+## Submit Measured Variables
 
 Within an experiment various phenotypes can be measured and these are called **Measured Variables**. Each of these consist of unique *triples* (three distinct pieces of information) that define:
 
@@ -9,7 +9,7 @@ Within an experiment various phenotypes can be measured and these are called **M
 Before the Plots data that contains phenotypic values can be submitted, the required *Measured Variables* need to have been imported into the system. The form for submitting these ontology terms is available at [https://grassroots.tools/private/service/field_trial-submit_measured_variables](https://grassroots.tools/private/service/field_trial-submit_measured_variables)
 
 The data is submitted as a spreadsheet where each row contains the information for a single *Measured Variable*. 
-you can download a [spreadsheet](empty_measured_variables.csv) with the correct column headings ready for you to add your measured variable definitions to.
+You can download a [spreadsheet](empty_measured_variables.csv) with the correct column headings ready for you to add your measured variable definitions to.
 The column headings are described below: 
 
  * **Variable Identifier** *: This is the unique URI for this variable.
@@ -28,7 +28,7 @@ The column headings are described below:
  * **Unit Name** *: The name of the unit used.
  * **Unit Description**: An optional description of the unit being used.
  * **Unit Abbreviation**: An optional abbreviation of the unit being used.
- * **Scale Class** *: This denotes that type of values that this Measured Variable can take and we use the possible options defined by the Crop Ontology. These are:
+ * **Scale Class** *: This denotes the type of values that this Measured Variable can take and we use the possible options defined by the Crop Ontology. These are:
 
     * **Date**:
 The date class is for events expressed in a time format, *e.g.* “yyyymmdd hh:mm:ss –

@@ -49,7 +49,7 @@ The general details from the study can be displayed by clicking on the `View Stu
 
 ### Create Study
 
-Although the fully-fledged [study editor](https://grassroots.tools/docs/user/services/field_trial/submit_study.md) has options to specify many pieces of metadata, it is possible to create a minimal version of a Study within the app itself. 
+Although the fully-fledged [study editor](../services/field_trial/submit_study.md) has options to specify many pieces of metadata, it is possible to create a minimal version of a Study within the app itself. 
 Clicking on the `Create Study` button will take you to the _Create a Study_ screen where you can add this minimal data.
 
 ![Study Creator](images/create_study_1.png "Create a new Study")

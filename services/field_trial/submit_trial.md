@@ -1,4 +1,4 @@
-## Submitting Trials
+# Submitting Trials
 
 Trials can consist of one or more experimental studies.  The form for submitting or editing an existing Field Trial is available at [https://grassroots.tools/private/service/field_trial-submit_trial](https://grassroots.tools/private/service/field_trial-submit_trial "Submit Field Trial service")
 

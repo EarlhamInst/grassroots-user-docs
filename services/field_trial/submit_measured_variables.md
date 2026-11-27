@@ -1,4 +1,4 @@
-## Submit Measured Variables
+# Submitting Measured Variables
 
 Within an experiment various phenotypes can be measured and these are called **Measured Variables**. Each of these consist of unique *triples* (three distinct pieces of information) that define:
 

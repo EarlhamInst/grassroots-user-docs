@@ -1,4 +1,4 @@
-## Introduction
+# BLAST
 
 [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) is a tool by NCBI to find regions of similarity between biological sequences. 
 It can compare nucleotide or protein sequences to sequence databases and calculate the statistical significance of how similar they are.

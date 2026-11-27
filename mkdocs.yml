@@ -1,0 +1,75 @@
+site_name: Grassroots User Documentation
+site_url: https://grassroots.tools/docs/user/
+site_description: How to use the Grassroots services, the Field Trials system and the mobile app.
+repo_url: https://github.com/TGAC/grassroots-user-docs
+edit_uri: blob/master/
+copyright: Earlham Institute, Norwich Research Park, Norwich, NR4 7UZ, UK
+
+# The pages live in services/ and mobile_app/ at the top of this repository.
+# docs/ holds the home page and symlinks to those folders, because MkDocs
+# cannot use the folder that contains mkdocs.yml as its docs_dir.
+docs_dir: docs
+site_dir: site
+
+# Keep page addresses the same shape as the source files,
+# e.g. services/field_trial/submit_plots.html
+use_directory_urls: false
+
+theme:
+  name: readthedocs
+  locale: en
+  navigation_depth: 3
+  collapse_navigation: false
+  titles_only: false
+  sticky_navigation: true
+  include_homepage_in_sidebar: true
+  prev_next_buttons_location: both
+  highlightjs: true
+  hljs_languages:
+    - json
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+
+exclude_docs: |
+  .DS_Store
+
+nav:
+  - Home: index.md
+  - Services overview: services/index.md
+  - Field Trials:
+      - Introduction: services/field_trial/index.md
+      - "Tutorial: Submitting a Field Trial": services/field_trial/tutorial.md
+      - Submitting Data:
+          - Obtaining an ORCID: services/field_trial/orcid.md
+          - Submitting Programmes: services/field_trial/submit_programme.md
+          - Submitting Trials: services/field_trial/submit_trial.md
+          - Submitting Locations: services/field_trial/submit_location.md
+          - Submitting Studies: services/field_trial/submit_study.md
+          - Submitting Measured Variables: services/field_trial/submit_measured_variables.md
+          - Submitting Plots: services/field_trial/submit_plots.md
+      - Searching & Visualising Data:
+          - Main Field Trials Portal: services/field_trial/fieldtrials_general_table.md
+          - Plot Data: services/field_trial/fieldtrials_study_table.md
+          - Heatmaps: services/field_trial/heatmaps.md
+          - Field Trials Search Portal: services/field_trial/search_portal.md
+          - Measured Phenotype Variables: services/field_trial/search_measured_variables.md
+          - Treatments: services/field_trial/search_treatments.md
+      - Downloading Data:
+          - Frictionless Data Package: services/field_trial/download_study_fd.md
+          - CSV File: services/field_trial/download_study_CSV.md
+  - Mobile App:
+      - Browsing & Submitting Data: mobile_app/index.md
+      - Scanning QR Codes: mobile_app/scanning.md
+  - Search Service: services/search/index.md
+  - BLAST:
+      - Introduction: services/blast/index.md
+      - BLAST Services: services/blast/search.md

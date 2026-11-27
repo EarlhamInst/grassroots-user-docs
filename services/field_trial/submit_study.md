@@ -1,4 +1,4 @@
-## Submitting Studies
+# Submitting Studies
 
 The form for submitting or editing an existing Study is available at [https://grassroots.tools/private/service/field_trial-submit_study](https://grassroots.tools/private/service/field_trial-submit_study).
 
@@ -43,7 +43,7 @@ main forms that you will need to complete and has a number of fields:
     To map the plots defined in this Study to the shapes in this file, we have a value called *plot_id* which is set
     to the id of the relevant plot. For instance the following snippet has the shape details for *plot_id* of 60 which 
     refers to the plot with *Plot ID* of 60 in the table uploaded when 
-    [submitting plots](https://grassroots.tools/docs/user/services/field_trial/submit_plots.md).
+    [submitting plots](submit_plots.md).
 
 ``` {.json}
 {
@@ -72,7 +72,7 @@ main forms that you will need to complete and has a number of fields:
 ```
  
 
-### Layout
+## Layout
 
  * **Aspect**: The direction of the plots layout. If this is not known, choose *Unknown*. 
  * **Slope**: The slope of the field.
@@ -90,7 +90,7 @@ there are in each of blocks between the tractor routes.
  * **Horizontal plot block gap**: This is the distance, in metres, between each block of plots within a row.
  * **Vertical plot block gap**: This is the distance, in metres, between each block of plots within a column.
 
-### Default plot data
+## Default plot data
 
 To make the plots data easier to enter if you have a standard layout, you can set some default parameters
 here and Grassroots will automatically create a partially-completed spreadsheet for plots data for this
@@ -106,7 +106,7 @@ To automatically generate the spreadsheet of Plot data, at least both of the *Nu
 *Number of plot columns* parameters need to be specified. Grassroots will generate a row in the
 spreadsheet for each unique possible combination of the row, column and replicate values.
 
-### Treatment Factors
+## Treatment Factors
 
 You can specify *Treatment Factors* that are used in this Study so that they can be added to the Plots spreadsheet
 data. To begin with find the *Treatments* that you want to use in this Study by using the [Search Treatments](search_treatments.md)
@@ -135,7 +135,7 @@ values for each Plot entry row.
 
 Press the + button to add a new set of treatment factors, and under each of them press Add Row to add new Labels and Values.
 
-### Contributors
+## Contributors
 
 If more people are involved in a particular study, it is possible to acknowledge them by adding them as contributors. It is possible to add as many contributors as needed. To add extra contributors, press the + button and then enter their name and email address. Optionally, you can also add role, affiliation and ORCID.
 

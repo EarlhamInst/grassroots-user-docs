@@ -1,4 +1,4 @@
-## Submitting a Location
+# Submitting a Location
       
 The form for submitting or editing an existing Location is available at [https://grassroots.tools/private/service/field_trial-submit_location](https://grassroots.tools/private/service/field_trial-submit_location "Submit Location service").
 

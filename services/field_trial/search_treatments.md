@@ -1,4 +1,4 @@
-## Search Treatments
+# Search Treatments
 
 URL: [https://grassroots.tools/service/field_trial-search_treatments](https://grassroots.tools/service/field_trial-search_treatments)
 

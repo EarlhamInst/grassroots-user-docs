@@ -1,4 +1,4 @@
-## Field Trial General View
+# Field Trial General View
 
 The main table listing all the available field trials studies can be accessed through the following link:
 [https://grassroots.tools/fieldtrial/](https://grassroots.tools/fieldtrial/)

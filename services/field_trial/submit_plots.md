@@ -6,7 +6,7 @@ Firstly, select the study that you wish to add the plots for from the drop down 
 
 ![The form for submitting field trial plots](images/7_submit_plot_service.png)
 
-Then drag and drop the Excel file that contains the plot observations. This will populate the table with the data that will be submitted.
+Then drag and drop the Excel or CSV file that contains the plot observations. This will populate the table with the data that will be submitted.
 
 ![The form for submitting field trial plots](images/7_submit_plot_table.png)
 
@@ -68,7 +68,7 @@ As well as the required fields listed above, the following optional fields can b
 
 ## Treatment Factors
 
-Treatment Factors are metadata that specify pieces of information such as the level of Nitrogen fertilizer used on a given plot and these can be added as extra columns within the spreadsheet. To specify the Treatment Factors to add search for the terms you want on the [Search Treatment Factors](https://grassroots.tools/docs/user/services/field_trial/search_treatments.md) page. The column headers that you need to put in the spreadsheet are the *Treatment Ontology* values from there.
+Treatment Factors are metadata that specify pieces of information such as the level of Nitrogen fertilizer used on a given plot and these can be added as extra columns within the spreadsheet. To specify the Treatment Factors to add search for the terms you want on the [Search Treatment Factors](search_treatments.md) page. The column headers that you need to put in the spreadsheet are the *Treatment Ontology* values from there.
 
 For example, if you wanted to add *Nitrogen fertilizer exposure* as a Treatment Factor to the spreadsheet, you would search at the above page and get a similar view to the screenshot below
 
@@ -76,7 +76,7 @@ For example, if you wanted to add *Nitrogen fertilizer exposure* as a Treatment 
 
 Copy the value from the *Treatment Ontology* column, which in this example is *PECO:0007102* and add this as a column header to the plots spreadsheet
 
-### Measured Variables
+## Measured Variables
 
 Measured Variables are the terms used to describe phenotypic experimental values that have been measured on a given plot. Similar to the approach of adding Treatment Factors described above these can be added as extra columns as follows:
 

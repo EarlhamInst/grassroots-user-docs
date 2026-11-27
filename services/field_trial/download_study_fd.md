@@ -1,4 +1,4 @@
-## Downloading Studies as Frictionless Data Packages
+# Downloading Studies as Frictionless Data Packages
 
 A key idea behind Grassroots is to allow for reuse of data and metadata as seamlessly as possible. 
 We have Application Programming Interfaces (APIs) for developers to use, however for users just trying to get all of a study’s data, a simpler solution is needed.
@@ -11,7 +11,7 @@ There are more details available [here](https://grassroots.tools/frictionless-da
 Once you have downloaded a Study of interest, you can unpack it using the [Grassroots Frictionless Data Tool](https://grassroots.tools/frictionless-data/grassroots-fd-client.md)  
 
 
-### Example
+## Example
 
 
 As an example, we can download the Frictionless Data Package for a Study from the Grassroots Field Trial service and unpack its data. If we use the [DFW TKNIL Set 2 JIC, Harvest 2018 - Seedproduction](https://grassroots.tools/fieldtrial/study/5bcdc979618dc26d682e4a52) Study, we can download its Frictionless data Package from [https://grassroots.tools/frictionless_data_packages/DFW%20TKNIL%20Set%202%20JIC,%20Harvest%202018%20-%20Seedproduction.json](https://grassroots.tools/frictionless_data_packages/DFW%20TKNIL%20Set%202%20JIC,%20Harvest%202018%20-%20Seedproduction.json).

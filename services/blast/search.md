@@ -1,4 +1,4 @@
-## BLAST Search Portal
+# BLAST Search Portal
 
 We have three different BLAST services available:
 

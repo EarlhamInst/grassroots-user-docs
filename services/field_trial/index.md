@@ -1,3 +1,5 @@
+# Field Trials
+
 ## Introduction
 
 The Grassroots system running at the Earlham Institute (EI) is being used to gather and catalogue the Field Trial information generated within the Designing Future Wheat (DFW) programme. 
@@ -28,7 +30,7 @@ All of the uploaded data is available in our field trial search portal which all
 
 The various services are described in more detail below, however for easy access, the links to each of the services are:
 
-### Registering an ORCID
+## Registering an ORCID
 
 To submit data into the DFW Field Trial system, you need to have an ORCID - a unique identifier that can be used to record your institution, affiliations, funding, publications, *etc.* ORCIDs are becoming favoured by funders, journals, and services like Grassroots because it allows: 
 
@@ -37,25 +39,27 @@ To submit data into the DFW Field Trial system, you need to have an ORCID - a un
 
 In this case, we can attribute your field trials to you as collectors of this information within DFW, but also control who is able to submit data thus preventing unauthorised people from gaining access to the system. 
 
-Registering for an ORCID takes a couple of minutes and will not expose any personal information about you. You can follow the [instructions for getting an ORCID](https://grassroots.tools/docs/user/services/field_trial/orcid.md).
+Registering for an ORCID takes a couple of minutes and will not expose any personal information about you. You can follow the [instructions for getting an ORCID](orcid.md).
 
-### Submitting data:
+## Submitting data
 
- * [Submitting a Programme](https://grassroots.tools/docs/user/services/field_trial/submit_programme.md)
- * [Submitting a Trial](https://grassroots.tools/docs/user/services/field_trial/submit_trial.md)
- * [Submitting a Location](https://grassroots.tools/docs/user/services/field_trial/submit_location.md)
- * [Submitting a Study](https://grassroots.tools/docs/user/services/field_trial/submit_study.md)
- * [Submitting Plots](https://grassroots.tools/docs/user/services/field_trial/submit_plots.md)
+New to submitting data? The [step-by-step tutorial](tutorial.md) walks through adding a Programme, Trial, Location, Study and Plots in order.
 
-### Searching and visualising data:
+ * [Submitting a Programme](submit_programme.md)
+ * [Submitting a Trial](submit_trial.md)
+ * [Submitting a Location](submit_location.md)
+ * [Submitting a Study](submit_study.md)
+ * [Submitting Plots](submit_plots.md)
 
-* [Main Field Trial Portal](https://grassroots.tools/docs/user/services/field_trial/fieldtrials_general_table.md)
-* [Plot Data](https://grassroots.tools/docs/user/services/field_trial/fieldtrials_study_table.md)
-* [Heatmaps](https://grassroots.tools/docs/user/services/field_trial/heatmaps.md)
-* [Field Trial Search Portal](https://grassroots.tools/docs/user/services/field_trial/search_portal.md)
-* [Search Measured Phenotype Variables](https://grassroots.tools/docs/user/services/field_trial/search_measured_variables.md)
-* [Search Treatments](https://grassroots.tools/docs/user/services/field_trial/search_treatments.md)
+## Searching and visualising data
 
-### Getting the data:
-* [Downloading Frictionless Data Package](https://grassroots.tools/docs/user/services/field_trial/download_study_fd.md)
-* [Downloading CSV File](https://grassroots.tools/docs/user/services/field_trial/download_study_CSV.md)
+* [Main Field Trial Portal](fieldtrials_general_table.md)
+* [Plot Data](fieldtrials_study_table.md)
+* [Heatmaps](heatmaps.md)
+* [Field Trial Search Portal](search_portal.md)
+* [Search Measured Phenotype Variables](search_measured_variables.md)
+* [Search Treatments](search_treatments.md)
+
+## Getting the data
+* [Downloading Frictionless Data Package](download_study_fd.md)
+* [Downloading CSV File](download_study_CSV.md)

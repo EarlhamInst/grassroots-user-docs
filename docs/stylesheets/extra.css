@@ -1,0 +1,21 @@
+/* Centre screenshots and keep them within the content column. */
+.rst-content img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Phone screenshots in the mobile app pages sit side by side in a centred div. */
+.rst-content div[align="center"] img {
+  display: inline-block;
+  margin: 0 0.5em 1em;
+  vertical-align: top;
+}
+
+.rst-content figcaption {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5em;
+}
